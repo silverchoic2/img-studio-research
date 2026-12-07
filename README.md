@@ -1,4 +1,4 @@
-# IMG STUDIO · Research Library
+# Product & UX Research · IMG STUDIO
 
 73개 서비스 · 842개 화면을 한곳에서 비교하는 리서치 툴
 
