@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "basis": "수집한 홈·탭 시작·편집기 시작 캡처에서 보이는 구성 요소. 사이드바 링크나 후속 화면의 기능은 포함하지 않음.",
   "categories": [
     {
@@ -19,7 +19,7 @@
     },
     {
       "id": "examples",
-      "label": "기능 예시",
+      "label": "기능 나열",
       "description": "기능 카드·활용 예시·시작 가이드로 작업 선택"
     },
     {
@@ -47,7 +47,8 @@
       ],
       "scope": "홈",
       "note": "중앙 생성 입력, 목업 종류, Inspiration collections",
-      "screenId": "recraft-01"
+      "screenId": "recraft-01",
+      "patternId": "input-reference-examples"
     },
     "express": {
       "tags": [
@@ -55,7 +56,8 @@
       ],
       "scope": "홈",
       "note": "제작 시작 방식과 Quick editing tools 카드. 템플릿은 탐색 링크만 표시",
-      "screenId": "express-01"
+      "screenId": "express-01",
+      "patternId": "examples"
     },
     "canva": {
       "tags": [
@@ -64,16 +66,18 @@
       ],
       "scope": "Canva AI 탭",
       "note": "하단 요청 입력과 소셜 게시물·프레젠테이션 등 요청 예시",
-      "screenId": "canva-01"
+      "screenId": "canva-01",
+      "patternId": "input-examples"
     },
     "runway": {
       "tags": [
-        "projects",
-        "examples"
+        "examples",
+        "projects"
       ],
       "scope": "대시보드",
       "note": "Recent Sessions와 Recent Generations, 영상·이미지 시작 도구",
-      "screenId": "runway-01"
+      "screenId": "runway-01",
+      "patternId": "examples-projects"
     },
     "gamma": {
       "tags": [
@@ -81,7 +85,8 @@
       ],
       "scope": "홈",
       "note": "최근 문서 목록과 새 문서 만들기",
-      "screenId": "gamma-01"
+      "screenId": "gamma-01",
+      "patternId": "projects"
     },
     "luma": {
       "tags": [
@@ -90,7 +95,8 @@
       ],
       "scope": "Boards 탭",
       "note": "요청 입력 아래 기존 보드 목록",
-      "screenId": "luma-01"
+      "screenId": "luma-01",
+      "patternId": "input-projects"
     },
     "higgsfield": {
       "tags": [
@@ -99,7 +105,8 @@
       ],
       "scope": "홈",
       "note": "영상 생성 입력과 My projects 목록",
-      "screenId": "higgsfield-01"
+      "screenId": "higgsfield-01",
+      "patternId": "input-projects"
     },
     "magnific": {
       "tags": [
@@ -109,7 +116,8 @@
       ],
       "scope": "Assistant 탭",
       "note": "이미지 첨부 요청창, Explore templates, 작업별 예시 카드",
-      "screenId": "magnific-01"
+      "screenId": "magnific-01",
+      "patternId": "input-templates-examples"
     },
     "leonardo": {
       "tags": [
@@ -119,7 +127,8 @@
       ],
       "scope": "홈",
       "note": "요청 입력, Featured Blueprints 작업 예시, Community Creations",
-      "screenId": "leonardo-01"
+      "screenId": "leonardo-01",
+      "patternId": "input-reference-examples"
     },
     "descript": {
       "tags": [
@@ -128,7 +137,8 @@
       ],
       "scope": "홈",
       "note": "요청 입력과 Popular features 및 작업 예시",
-      "screenId": "descript-01"
+      "screenId": "descript-01",
+      "patternId": "input-examples"
     },
     "stitch": {
       "tags": [
@@ -138,7 +148,8 @@
       ],
       "scope": "프로젝트 시작",
       "note": "중앙 요청창과 예시 프롬프트, 좌측 최근 프로젝트와 예제",
-      "screenId": "stitch-01"
+      "screenId": "stitch-01",
+      "patternId": "input-examples-projects"
     },
     "v0": {
       "tags": [
@@ -148,7 +159,8 @@
       ],
       "scope": "홈",
       "note": "요청 입력, 시작 작업 칩, 커뮤니티 제작물 갤러리",
-      "screenId": "v0-01"
+      "screenId": "v0-01",
+      "patternId": "input-reference-examples"
     },
     "lovable": {
       "tags": [
@@ -157,7 +169,8 @@
       ],
       "scope": "홈",
       "note": "큰 요청창 아래 Shared with me 작업 목록. Templates는 비활성 탭",
-      "screenId": "lovable-01"
+      "screenId": "lovable-01",
+      "patternId": "input-projects"
     },
     "jasper": {
       "tags": [
@@ -167,7 +180,8 @@
       ],
       "scope": "홈",
       "note": "요청 입력, Get Started 및 Featured Agents, Recent Projects",
-      "screenId": "jasper-01"
+      "screenId": "jasper-01",
+      "patternId": "input-examples-projects"
     },
     "jitter": {
       "tags": [
@@ -175,7 +189,8 @@
       ],
       "scope": "Drafts 탭",
       "note": "기존 파일 카드와 새 파일 생성",
-      "screenId": "jitter-01"
+      "screenId": "jitter-01",
+      "patternId": "projects"
     },
     "figma": {
       "tags": [
@@ -183,16 +198,18 @@
       ],
       "scope": "Recents 탭",
       "note": "최근 편집 파일을 썸네일 목록으로 표시",
-      "screenId": "figma-01"
+      "screenId": "figma-01",
+      "patternId": "projects"
     },
     "pitch": {
       "tags": [
-        "projects",
-        "examples"
+        "examples",
+        "projects"
       ],
       "scope": "홈",
       "note": "시작 가이드가 담긴 예시 프레젠테이션 파일",
-      "screenId": "pitch-01"
+      "screenId": "pitch-01",
+      "patternId": "examples-projects"
     },
     "framer": {
       "tags": [
@@ -201,16 +218,18 @@
       ],
       "scope": "Get Started",
       "note": "앱 투어·학습 카드와 빈 프로젝트 목록",
-      "screenId": "framer-01"
+      "screenId": "framer-01",
+      "patternId": "examples-projects"
     },
     "spline": {
       "tags": [
-        "examples",
-        "templates"
+        "templates",
+        "examples"
       ],
       "scope": "Get Started",
       "note": "시작 도구, 튜토리얼, 재사용 가능한 Examples From Library",
-      "screenId": "spline-01"
+      "screenId": "spline-01",
+      "patternId": "templates-examples"
     },
     "flora": {
       "tags": [
@@ -219,7 +238,8 @@
       ],
       "scope": "Community 탭",
       "note": "튜토리얼 카드와 Editor’s Choice 작품 모음",
-      "screenId": "flora-01"
+      "screenId": "flora-01",
+      "patternId": "reference-examples"
     },
     "krea": {
       "tags": [
@@ -227,7 +247,8 @@
       ],
       "scope": "홈",
       "note": "모델 소개 배너와 Generate 도구 카드. 갤러리는 제목만 노출",
-      "screenId": "krea-01"
+      "screenId": "krea-01",
+      "patternId": "examples"
     },
     "bloom": {
       "tags": [
@@ -236,7 +257,8 @@
       ],
       "scope": "Overview",
       "note": "광고·이미지 생성 기능 카드와 브랜드·업로드 자료 요약",
-      "screenId": "bloom-01"
+      "screenId": "bloom-01",
+      "patternId": "examples-projects"
     },
     "veed": {
       "tags": [
@@ -245,17 +267,19 @@
       ],
       "scope": "Get started",
       "note": "제작 유형별 도구와 Recent Videos",
-      "screenId": "veed-01"
+      "screenId": "veed-01",
+      "patternId": "examples-projects"
     },
     "synthesia": {
       "tags": [
-        "examples",
         "templates",
+        "examples",
         "projects"
       ],
       "scope": "홈",
       "note": "제작 도구, 시작 안내, Get inspired 템플릿과 My assets 영역",
-      "screenId": "synthesia-01"
+      "screenId": "synthesia-01",
+      "patternId": "templates-examples-projects"
     },
     "glide": {
       "tags": [
@@ -264,7 +288,8 @@
       ],
       "scope": "Apps 탭",
       "note": "기존 앱 목록과 Suggested templates",
-      "screenId": "glide-01"
+      "screenId": "glide-01",
+      "patternId": "templates-projects"
     },
     "midjourney": {
       "tags": [
@@ -272,7 +297,8 @@
       ],
       "scope": "Explore 탭",
       "note": "커뮤니티 이미지 피드. 상단 검색창은 생성 인풋으로 분류하지 않음",
-      "screenId": "midjourney-01"
+      "screenId": "midjourney-01",
+      "patternId": "reference"
     },
     "variant": {
       "tags": [
@@ -281,7 +307,8 @@
       ],
       "scope": "Community 탭",
       "note": "작품 갤러리와 하단 제작 요청창",
-      "screenId": "variant-01"
+      "screenId": "variant-01",
+      "patternId": "input-reference"
     },
     "visual-electric": {
       "tags": [
@@ -289,7 +316,8 @@
       ],
       "scope": "Canvases 탭",
       "note": "기존 캔버스 목록과 새 캔버스 만들기",
-      "screenId": "visual-electric-01"
+      "screenId": "visual-electric-01",
+      "patternId": "projects"
     },
     "magicpath": {
       "tags": [
@@ -297,16 +325,18 @@
       ],
       "scope": "My files 탭",
       "note": "기존 파일 썸네일 목록",
-      "screenId": "magicpath-01"
+      "screenId": "magicpath-01",
+      "patternId": "projects"
     },
     "relume": {
       "tags": [
-        "projects",
-        "examples"
+        "examples",
+        "projects"
       ],
       "scope": "Site Builder",
       "note": "최근 프로젝트와 시작 튜토리얼",
-      "screenId": "relume-01"
+      "screenId": "relume-01",
+      "patternId": "examples-projects"
     },
     "webflow": {
       "tags": [
@@ -314,7 +344,8 @@
       ],
       "scope": "Dashboard",
       "note": "사이트 프로젝트 목록",
-      "screenId": "webflow-01"
+      "screenId": "webflow-01",
+      "patternId": "projects"
     },
     "wix": {
       "tags": [
@@ -322,7 +353,8 @@
       ],
       "scope": "Sites 탭",
       "note": "폴더와 사이트 목록",
-      "screenId": "wix-01"
+      "screenId": "wix-01",
+      "patternId": "projects"
     },
     "rive": {
       "tags": [
@@ -330,25 +362,28 @@
       ],
       "scope": "Drafts 탭",
       "note": "기존 애니메이션 파일 목록",
-      "screenId": "rive-01"
+      "screenId": "rive-01",
+      "patternId": "projects"
     },
     "sketch": {
       "tags": [
-        "projects",
-        "examples"
+        "examples",
+        "projects"
       ],
       "scope": "All Documents",
       "note": "빈 문서 목록과 시작·협업 가이드",
-      "screenId": "sketch-01"
+      "screenId": "sketch-01",
+      "patternId": "examples-projects"
     },
     "air": {
       "tags": [
-        "projects",
-        "examples"
+        "examples",
+        "projects"
       ],
       "scope": "안내 보드",
       "note": "보드 형태의 자료 목록과 기능별 시작 안내",
-      "screenId": "air-01"
+      "screenId": "air-01",
+      "patternId": "examples-projects"
     },
     "frame-io": {
       "tags": [
@@ -356,7 +391,8 @@
       ],
       "scope": "홈",
       "note": "프로젝트 목록과 새 프로젝트 만들기",
-      "screenId": "frame-io-01"
+      "screenId": "frame-io-01",
+      "patternId": "projects"
     },
     "savee": {
       "tags": [
@@ -364,7 +400,8 @@
       ],
       "scope": "홈",
       "note": "이미지 레퍼런스 피드",
-      "screenId": "savee-01"
+      "screenId": "savee-01",
+      "patternId": "reference"
     },
     "dribbble": {
       "tags": [
@@ -372,7 +409,8 @@
       ],
       "scope": "홈",
       "note": "추천 디자인 작품과 탐색 검색. 생성 요청 입력이 아님",
-      "screenId": "dribbble-01"
+      "screenId": "dribbble-01",
+      "patternId": "reference"
     },
     "behance": {
       "tags": [
@@ -380,7 +418,8 @@
       ],
       "scope": "For You 탭",
       "note": "추천 프로젝트와 작품 피드",
-      "screenId": "behance-01"
+      "screenId": "behance-01",
+      "patternId": "reference"
     },
     "fal": {
       "tags": [
@@ -388,7 +427,8 @@
       ],
       "scope": "Dashboard",
       "note": "API·모델 사용 시작 안내와 최근 모델 상태",
-      "screenId": "fal-01"
+      "screenId": "fal-01",
+      "patternId": "examples"
     },
     "miro": {
       "tags": [
@@ -398,16 +438,18 @@
       ],
       "scope": "보드 시작",
       "note": "빈 보드 위 요청창과 작업 예시",
-      "screenId": "miro-01"
+      "screenId": "miro-01",
+      "patternId": "input-examples-canvas"
     },
     "tally": {
       "tags": [
-        "canvas",
-        "examples"
+        "examples",
+        "canvas"
       ],
       "scope": "폼 시작",
       "note": "빈 폼 편집 영역과 시작 방법·기능 가이드. 템플릿은 링크만 표시",
-      "screenId": "tally-01"
+      "screenId": "tally-01",
+      "patternId": "examples-canvas"
     },
     "airtable": {
       "tags": [
@@ -416,7 +458,8 @@
       ],
       "scope": "홈",
       "note": "네 가지 시작 방식 카드와 최근 작업 목록",
-      "screenId": "airtable-01"
+      "screenId": "airtable-01",
+      "patternId": "examples-projects"
     },
     "slite": {
       "tags": [
@@ -424,7 +467,8 @@
       ],
       "scope": "미확인",
       "note": "템플릿 선택창 캡처만 있어 그 이전 첫 화면은 확인 불가",
-      "screenId": "slite-01"
+      "screenId": "slite-01",
+      "patternId": "unclassified"
     },
     "typeform": {
       "tags": [
@@ -433,16 +477,18 @@
       ],
       "scope": "폼 목록",
       "note": "추천 설문 작업 카드와 기존 폼 목록",
-      "screenId": "typeform-01"
+      "screenId": "typeform-01",
+      "patternId": "examples-projects"
     },
     "craft": {
       "tags": [
-        "projects",
-        "examples"
+        "examples",
+        "projects"
       ],
       "scope": "All Docs",
       "note": "문서 목록과 시작 가이드 문서",
-      "screenId": "craft-01"
+      "screenId": "craft-01",
+      "patternId": "examples-projects"
     },
     "copy-ai": {
       "tags": [
@@ -450,7 +496,8 @@
       ],
       "scope": "Content Agent Studio",
       "note": "기존 콘텐츠 에이전트 목록",
-      "screenId": "copy-ai-01"
+      "screenId": "copy-ai-01",
+      "patternId": "projects"
     },
     "replit": {
       "tags": [
@@ -459,34 +506,38 @@
       ],
       "scope": "홈",
       "note": "제작 요청창과 결과 유형·예시 프롬프트",
-      "screenId": "replit-01"
+      "screenId": "replit-01",
+      "patternId": "input-examples"
     },
     "notion": {
       "tags": [
-        "canvas",
-        "examples"
+        "examples",
+        "canvas"
       ],
       "scope": "작업 공간",
       "note": "문서 편집 공간과 시작 안내 문서",
-      "screenId": "notion-01"
+      "screenId": "notion-01",
+      "patternId": "examples-canvas"
     },
     "felt": {
       "tags": [
-        "projects",
-        "examples"
+        "examples",
+        "projects"
       ],
       "scope": "Recents",
       "note": "최근 지도·예제 지도와 기능 가이드",
-      "screenId": "felt-01"
+      "screenId": "felt-01",
+      "patternId": "examples-projects"
     },
     "microsoft-loop": {
       "tags": [
-        "canvas",
-        "examples"
+        "examples",
+        "canvas"
       ],
       "scope": "작업 공간",
       "note": "페이지 목록과 바로 열린 안내 문서 편집 영역",
-      "screenId": "microsoft-loop-01"
+      "screenId": "microsoft-loop-01",
+      "patternId": "examples-canvas"
     },
     "subframe": {
       "tags": [
@@ -494,7 +545,8 @@
       ],
       "scope": "프로젝트 목록",
       "note": "빈 프로젝트 목록과 새 프로젝트 만들기",
-      "screenId": "subframe-01"
+      "screenId": "subframe-01",
+      "patternId": "projects"
     },
     "grammarly": {
       "tags": [
@@ -502,7 +554,8 @@
       ],
       "scope": "미확인",
       "note": "작성 중인 문서의 검토 화면만 있어 진입 화면은 확인 불가",
-      "screenId": "grammarly-01"
+      "screenId": "grammarly-01",
+      "patternId": "unclassified"
     },
     "manus": {
       "tags": [
@@ -511,7 +564,8 @@
       ],
       "scope": "작업 시작",
       "note": "중앙 요청창과 슬라이드·웹사이트 등 제작 유형",
-      "screenId": "manus-01"
+      "screenId": "manus-01",
+      "patternId": "input-examples"
     },
     "claude": {
       "tags": [
@@ -520,7 +574,8 @@
       ],
       "scope": "Artifacts 탭",
       "note": "Inspiration 갤러리에서 기능과 결과물 예시 탐색. 일반 대화 홈과 구분",
-      "screenId": "claude-01"
+      "screenId": "claude-01",
+      "patternId": "reference-examples"
     },
     "base44": {
       "tags": [
@@ -529,7 +584,8 @@
       ],
       "scope": "홈",
       "note": "중앙 요청창과 하단 Beautiful templates",
-      "screenId": "base44-01"
+      "screenId": "base44-01",
+      "patternId": "input-templates"
     },
     "fabric": {
       "tags": [
@@ -537,7 +593,8 @@
       ],
       "scope": "미확인",
       "note": "새 콘텐츠 메뉴 뒤 첫 화면이 흐려져 구조 확인 불가",
-      "screenId": "fabric-01"
+      "screenId": "fabric-01",
+      "patternId": "unclassified"
     },
     "google-drive": {
       "tags": [
@@ -545,7 +602,8 @@
       ],
       "scope": "홈",
       "note": "업로드 메뉴 뒤 추천 파일 목록 확인",
-      "screenId": "google-drive-01"
+      "screenId": "google-drive-01",
+      "patternId": "projects"
     },
     "emergent": {
       "tags": [
@@ -554,7 +612,8 @@
       ],
       "scope": "홈",
       "note": "제작 요청창과 추천 프롬프트",
-      "screenId": "emergent-01"
+      "screenId": "emergent-01",
+      "patternId": "input-examples"
     },
     "n8n": {
       "tags": [
@@ -563,17 +622,19 @@
       ],
       "scope": "AI 작업 시작",
       "note": "자동화 요청창과 업무 예시 칩",
-      "screenId": "n8n-01"
+      "screenId": "n8n-01",
+      "patternId": "input-examples"
     },
     "kling": {
       "tags": [
         "input",
-        "examples",
-        "reference"
+        "reference",
+        "examples"
       ],
       "scope": "공개 홈",
       "note": "생성 요청창, Skills 카드, 추천 작품 피드",
-      "screenId": "kling-08"
+      "screenId": "kling-08",
+      "patternId": "input-reference-examples"
     },
     "visme": {
       "tags": [
@@ -583,7 +644,8 @@
       ],
       "scope": "대시보드",
       "note": "제작 유형, 최근 프로젝트, 브랜드 템플릿",
-      "screenId": "visme-11"
+      "screenId": "visme-11",
+      "patternId": "templates-examples-projects"
     },
     "napkin": {
       "tags": [
@@ -591,7 +653,8 @@
       ],
       "scope": "시작 안내",
       "note": "처음 문서를 만드는 버튼만 있는 환영 화면",
-      "screenId": "napkin-01"
+      "screenId": "napkin-01",
+      "patternId": "unclassified"
     },
     "fotor": {
       "tags": [
@@ -599,7 +662,8 @@
       ],
       "scope": "My Creation 탭",
       "note": "생성해 보관한 이미지 목록. 생성 홈과 구분",
-      "screenId": "fotor-01"
+      "screenId": "fotor-01",
+      "patternId": "projects"
     },
     "photoroom": {
       "tags": [
@@ -608,7 +672,8 @@
       ],
       "scope": "사진 작업 시작",
       "note": "사진 업로드와 처리해 볼 샘플 이미지",
-      "screenId": "photoroom-01"
+      "screenId": "photoroom-01",
+      "patternId": "input-examples"
     },
     "miri": {
       "tags": [
@@ -616,7 +681,8 @@
       ],
       "scope": "템플릿 탐색 시작",
       "note": "템플릿 검색과 추천 템플릿 카드",
-      "screenId": "miri-01"
+      "screenId": "miri-01",
+      "patternId": "templates"
     },
     "beautiful": {
       "tags": [
@@ -624,7 +690,8 @@
       ],
       "scope": "미확인",
       "note": "내보내기·편집 가이드 캡처만 있어 첫 화면은 확인 불가",
-      "screenId": "beautiful-01"
+      "screenId": "beautiful-01",
+      "patternId": "unclassified"
     },
     "ideogram": {
       "tags": [
@@ -632,7 +699,8 @@
       ],
       "scope": "미확인",
       "note": "이미지 상세·수정·출력 캡처만 있어 첫 화면은 확인 불가",
-      "screenId": "ideogram-01"
+      "screenId": "ideogram-01",
+      "patternId": "unclassified"
     },
     "kittl": {
       "tags": [
@@ -640,7 +708,8 @@
       ],
       "scope": "미확인",
       "note": "소개 페이지의 기능 설명 구간만 있어 앱 첫 화면은 확인 불가",
-      "screenId": "kittl-01"
+      "screenId": "kittl-01",
+      "patternId": "unclassified"
     },
     "designer": {
       "tags": [
@@ -649,7 +718,8 @@
       ],
       "scope": "홈",
       "note": "중앙 제작 요청과 이미지·아이콘·배너 등 제작 예시",
-      "screenId": "designer-01"
+      "screenId": "designer-01",
+      "patternId": "input-examples"
     },
     "firefly": {
       "tags": [
@@ -658,16 +728,18 @@
       ],
       "scope": "AI 스튜디오",
       "note": "생성 요청 입력과 빠른 작업 도구",
-      "screenId": "firefly-01"
+      "screenId": "firefly-01",
+      "patternId": "input-examples"
     },
     "photopea": {
       "tags": [
-        "canvas",
-        "input"
+        "input",
+        "canvas"
       ],
       "scope": "편집기 시작",
       "note": "편집기에서 새 프로젝트 또는 파일 열기·드롭으로 시작",
-      "screenId": "photopea-01"
+      "screenId": "photopea-01",
+      "patternId": "input-canvas"
     },
     "polotno": {
       "tags": [
@@ -675,7 +747,199 @@
       ],
       "scope": "편집기 시작",
       "note": "빈 캔버스와 좌측 편집 도구로 바로 시작",
-      "screenId": "polotno-01"
+      "screenId": "polotno-01",
+      "patternId": "canvas"
     }
-  }
+  },
+  "selectionMode": "single-exact-combination",
+  "patterns": [
+    {
+      "id": "input-templates",
+      "tags": [
+        "input",
+        "templates"
+      ],
+      "label": "인풋 + 템플릿",
+      "count": 1
+    },
+    {
+      "id": "input-templates-examples",
+      "tags": [
+        "input",
+        "templates",
+        "examples"
+      ],
+      "label": "인풋 + 템플릿 + 기능 나열",
+      "count": 1
+    },
+    {
+      "id": "input-reference",
+      "tags": [
+        "input",
+        "reference"
+      ],
+      "label": "인풋 + 레퍼런스",
+      "count": 1
+    },
+    {
+      "id": "input-reference-examples",
+      "tags": [
+        "input",
+        "reference",
+        "examples"
+      ],
+      "label": "인풋 + 레퍼런스 + 기능 나열",
+      "count": 4
+    },
+    {
+      "id": "input-examples",
+      "tags": [
+        "input",
+        "examples"
+      ],
+      "label": "인풋 + 기능 나열",
+      "count": 9
+    },
+    {
+      "id": "input-examples-projects",
+      "tags": [
+        "input",
+        "examples",
+        "projects"
+      ],
+      "label": "인풋 + 기능 나열 + 작업 목록",
+      "count": 2
+    },
+    {
+      "id": "input-examples-canvas",
+      "tags": [
+        "input",
+        "examples",
+        "canvas"
+      ],
+      "label": "인풋 + 기능 나열 + 캔버스",
+      "count": 1
+    },
+    {
+      "id": "input-projects",
+      "tags": [
+        "input",
+        "projects"
+      ],
+      "label": "인풋 + 작업 목록",
+      "count": 3
+    },
+    {
+      "id": "input-canvas",
+      "tags": [
+        "input",
+        "canvas"
+      ],
+      "label": "인풋 + 캔버스",
+      "count": 1
+    },
+    {
+      "id": "templates",
+      "tags": [
+        "templates"
+      ],
+      "label": "템플릿",
+      "count": 1
+    },
+    {
+      "id": "templates-examples",
+      "tags": [
+        "templates",
+        "examples"
+      ],
+      "label": "템플릿 + 기능 나열",
+      "count": 1
+    },
+    {
+      "id": "templates-examples-projects",
+      "tags": [
+        "templates",
+        "examples",
+        "projects"
+      ],
+      "label": "템플릿 + 기능 나열 + 작업 목록",
+      "count": 2
+    },
+    {
+      "id": "templates-projects",
+      "tags": [
+        "templates",
+        "projects"
+      ],
+      "label": "템플릿 + 작업 목록",
+      "count": 1
+    },
+    {
+      "id": "reference",
+      "tags": [
+        "reference"
+      ],
+      "label": "레퍼런스",
+      "count": 4
+    },
+    {
+      "id": "reference-examples",
+      "tags": [
+        "reference",
+        "examples"
+      ],
+      "label": "레퍼런스 + 기능 나열",
+      "count": 2
+    },
+    {
+      "id": "examples",
+      "tags": [
+        "examples"
+      ],
+      "label": "기능 나열",
+      "count": 3
+    },
+    {
+      "id": "examples-projects",
+      "tags": [
+        "examples",
+        "projects"
+      ],
+      "label": "기능 나열 + 작업 목록",
+      "count": 12
+    },
+    {
+      "id": "examples-canvas",
+      "tags": [
+        "examples",
+        "canvas"
+      ],
+      "label": "기능 나열 + 캔버스",
+      "count": 3
+    },
+    {
+      "id": "projects",
+      "tags": [
+        "projects"
+      ],
+      "label": "작업 목록",
+      "count": 13
+    },
+    {
+      "id": "canvas",
+      "tags": [
+        "canvas"
+      ],
+      "label": "캔버스",
+      "count": 1
+    },
+    {
+      "id": "unclassified",
+      "tags": [
+        "unclassified"
+      ],
+      "label": "기타·미확인",
+      "count": 7
+    }
+  ]
 }
